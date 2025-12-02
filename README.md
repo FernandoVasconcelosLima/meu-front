@@ -1,4 +1,5 @@
 # MeuFront
+![Tela do Projeto](screenshots/MeuFront-GoogleChrome-02_12_2025-13_38_45.png)
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.1.
 
